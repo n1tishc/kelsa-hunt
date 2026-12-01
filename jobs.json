@@ -1,5 +1,5 @@
 {
-"count": 80344,
+"count": 80346,
 "jobs": {
 "ambicuity:1-click-logistics-software-engineer-i---md-hagerstown,-md,-us:b448a2fd309a057a38d7d41a0a41d603": {
 "aggregator_source": "JobSpy (Indeed)",
@@ -366351,6 +366351,21 @@
 "uid": "eightfold:ralliant:qualitrol:1133916867092",
 "url": "https://ralliant.eightfold.ai/careers/job/1133916867092"
 },
+"eightfold:ralliant:qualitrol:1133916926128": {
+"category": "",
+"closed_at": null,
+"company": "Qualitrol",
+"degrees": [],
+"first_seen": 1796107365,
+"locations": [
+"Fairport, NY, United States"
+],
+"posted": 1796078739,
+"source": "Eightfold",
+"title": "Customer Success Engineer \u2013 Analytics as a Service",
+"uid": "eightfold:ralliant:qualitrol:1133916926128",
+"url": "https://ralliant.eightfold.ai/careers/job/1133916926128"
+},
 "eightfold:ralliant:qualitrol:1133916941991": {
 "category": "",
 "closed_at": null,
@@ -366365,6 +366380,21 @@
 "title": "Manager, Revenue Operations",
 "uid": "eightfold:ralliant:qualitrol:1133916941991",
 "url": "https://ralliant.eightfold.ai/careers/job/1133916941991"
+},
+"eightfold:ralliant:qualitrol:1133917200360": {
+"category": "",
+"closed_at": null,
+"company": "Qualitrol",
+"degrees": [],
+"first_seen": 1796107365,
+"locations": [
+"Fairport, NY, United States"
+],
+"posted": 1796075864,
+"source": "Eightfold",
+"title": "Shipping & Receiving Clerk",
+"uid": "eightfold:ralliant:qualitrol:1133917200360",
+"url": "https://ralliant.eightfold.ai/careers/job/1133917200360"
 },
 "gh:adyen:5359280": {
 "category": "",
@@ -1379456,6 +1379486,6 @@
 "url": "https://apply.workable.com/j/FD5AFF31DB"
 }
 },
-"updated": "2026-12-01T04:41:18+00:00",
+"updated": "2026-12-01T06:42:50+00:00",
 "version": 2
 }
