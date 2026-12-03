@@ -1,5 +1,5 @@
 {
-"count": 81066,
+"count": 81067,
 "jobs": {
 "ambicuity:1-click-logistics-software-engineer-i---md-hagerstown,-md,-us:b448a2fd309a057a38d7d41a0a41d603": {
 "aggregator_source": "JobSpy (Indeed)",
@@ -365910,7 +365910,7 @@
 },
 "eightfold:ralliant:qualitrol:1133914400415": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796271088,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1788893219,
@@ -367972,6 +367972,21 @@
 "uid": "eightfold:ralliant:qualitrol:1133916415017",
 "url": "https://ralliant.eightfold.ai/careers/job/1133916415017"
 },
+"eightfold:ralliant:qualitrol:1133916450530": {
+"category": "",
+"closed_at": null,
+"company": "Qualitrol",
+"degrees": [],
+"first_seen": 1796271088,
+"locations": [
+"Fairport, NY, United States"
+],
+"posted": 1796248027,
+"source": "Eightfold",
+"title": "EHS Coordinator",
+"uid": "eightfold:ralliant:qualitrol:1133916450530",
+"url": "https://ralliant.eightfold.ai/careers/job/1133916450530"
+},
 "eightfold:ralliant:qualitrol:1133916453240": {
 "category": "",
 "closed_at": 1792974224,
@@ -368319,7 +368334,7 @@
 },
 "eightfold:ralliant:qualitrol:1133916866660": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796271088,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1795562874,
@@ -1391903,6 +1391918,6 @@
 "url": "https://apply.workable.com/j/FD5AFF31DB"
 }
 },
-"updated": "2026-12-02T21:29:31+00:00",
+"updated": "2026-12-03T04:11:36+00:00",
 "version": 2
 }
