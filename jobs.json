@@ -1,5 +1,5 @@
 {
-"count": 82445,
+"count": 82446,
 "jobs": {
 "ambicuity:1-click-logistics-software-engineer-i---md-hagerstown,-md,-us:b448a2fd309a057a38d7d41a0a41d603": {
 "aggregator_source": "JobSpy (Indeed)",
@@ -368476,6 +368476,24 @@
 "title": "New Accounts - Application Services Associate",
 "uid": "dayforce:ibgllc:CANDIDATEPORTAL:302",
 "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/302"
+},
+"dayforce:ibgllc:CANDIDATEPORTAL:3021": {
+"category": "",
+"closed_at": null,
+"company": "Interactive Brokers",
+"degrees": [],
+"experience_years": [
+2
+],
+"first_seen": 1796730394,
+"locations": [
+"Kwun Tong, Kowloon, Hong Kong"
+],
+"posted": 1796680800,
+"source": "Dayforce",
+"title": "Compliance-APAC - FCC Analyst",
+"uid": "dayforce:ibgllc:CANDIDATEPORTAL:3021",
+"url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3021"
 },
 "dayforce:ibgllc:CANDIDATEPORTAL:306": {
 "category": "",
@@ -1415879,6 +1415897,6 @@
 "url": "https://apply.workable.com/j/FD5AFF31DB"
 }
 },
-"updated": "2026-12-08T10:53:23+00:00",
+"updated": "2026-12-08T11:46:39+00:00",
 "version": 2
 }
