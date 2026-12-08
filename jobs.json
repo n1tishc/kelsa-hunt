@@ -1,5 +1,5 @@
 {
-"count": 82446,
+"count": 82448,
 "jobs": {
 "ambicuity:1-click-logistics-software-engineer-i---md-hagerstown,-md,-us:b448a2fd309a057a38d7d41a0a41d603": {
 "aggregator_source": "JobSpy (Indeed)",
@@ -365736,7 +365736,7 @@
 },
 "dayforce:ibgllc:CANDIDATEPORTAL:1853": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796772385,
 "company": "Interactive Brokers",
 "degrees": [],
 "experience_years": [
@@ -368494,6 +368494,22 @@
 "title": "Compliance-APAC - FCC Analyst",
 "uid": "dayforce:ibgllc:CANDIDATEPORTAL:3021",
 "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3021"
+},
+"dayforce:ibgllc:CANDIDATEPORTAL:3025": {
+"category": "",
+"closed_at": null,
+"company": "Interactive Brokers",
+"degrees": [],
+"experience_years": [],
+"first_seen": 1796772385,
+"locations": [
+"Greenwich, CT, USA"
+],
+"posted": 1796727600,
+"source": "Dayforce",
+"title": "Marketing Data Analytics and Automation - Marketing Intern 2027",
+"uid": "dayforce:ibgllc:CANDIDATEPORTAL:3025",
+"url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3025"
 },
 "dayforce:ibgllc:CANDIDATEPORTAL:306": {
 "category": "",
@@ -371575,7 +371591,7 @@
 },
 "eightfold:ralliant:qualitrol:1133915901820": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796772385,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1790173349,
@@ -371605,7 +371621,7 @@
 },
 "eightfold:ralliant:qualitrol:1133915901822": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796772385,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1790173349,
@@ -371996,7 +372012,7 @@
 },
 "eightfold:ralliant:qualitrol:1133916135822": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796772385,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1791487397,
@@ -372357,6 +372373,22 @@
 "uid": "eightfold:ralliant:qualitrol:1133916337922",
 "url": "https://ralliant.eightfold.ai/careers/job/1133916337922"
 },
+"eightfold:ralliant:qualitrol:1133916338257": {
+"category": "",
+"closed_at": null,
+"company": "Qualitrol",
+"degrees": [],
+"first_seen": 1796772385,
+"locations": [
+"Fairport, NY, United States",
+"Remote, United States"
+],
+"posted": 1796759158,
+"source": "Eightfold",
+"title": "Product Application Engineer",
+"uid": "eightfold:ralliant:qualitrol:1133916338257",
+"url": "https://ralliant.eightfold.ai/careers/job/1133916338257"
+},
 "eightfold:ralliant:qualitrol:1133916402391": {
 "category": "",
 "closed_at": 1795051481,
@@ -372509,7 +372541,7 @@
 },
 "eightfold:ralliant:qualitrol:1133916523857": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796772385,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1793324921,
@@ -372704,7 +372736,7 @@
 },
 "eightfold:ralliant:qualitrol:1133916788845": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796772385,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1794266743,
@@ -372990,7 +373022,7 @@
 },
 "eightfold:ralliant:qualitrol:1133917262254": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796772385,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1796391679,
@@ -1415897,6 +1415929,6 @@
 "url": "https://apply.workable.com/j/FD5AFF31DB"
 }
 },
-"updated": "2026-12-08T11:46:39+00:00",
+"updated": "2026-12-08T23:26:33+00:00",
 "version": 2
 }
