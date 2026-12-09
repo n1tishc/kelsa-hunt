@@ -1,5 +1,5 @@
 {
-"count": 82899,
+"count": 82902,
 "jobs": {
 "ambicuity:1-click-logistics-software-engineer-i---md-hagerstown,-md,-us:b448a2fd309a057a38d7d41a0a41d603": {
 "aggregator_source": "JobSpy (Indeed)",
@@ -367010,9 +367010,9 @@
 "locations": [
 "Fort Lauderdale, FL, USA"
 ],
-"posted": 1785976200,
+"posted": 1785924000,
 "source": "Dayforce",
-"title": "Client Services Associate I (Bilingual Portuguese Fluent)",
+"title": "Trade Support / Professional Services Associate I (Portuguese Spanish)",
 "uid": "dayforce:ibgllc:CANDIDATEPORTAL:1994",
 "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/1994"
 },
@@ -367699,9 +367699,9 @@
 "locations": [
 "Fort Lauderdale, FL, USA"
 ],
-"posted": 1788395400,
+"posted": 1788343200,
 "source": "Dayforce",
-"title": "Client Services Associate I (Bilingual Spanish Fluent)",
+"title": "Trade Support / Professional Services Associate I (Bilingual Spanish) ",
 "uid": "dayforce:ibgllc:CANDIDATEPORTAL:2307",
 "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2307"
 },
@@ -368599,7 +368599,7 @@
 },
 "dayforce:ibgllc:CANDIDATEPORTAL:2681": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796858327,
 "company": "Interactive Brokers",
 "degrees": [],
 "experience_years": [],
@@ -369213,7 +369213,7 @@
 },
 "dayforce:ibgllc:CANDIDATEPORTAL:2943": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796858327,
 "company": "Interactive Brokers",
 "degrees": [],
 "experience_years": [],
@@ -369447,6 +369447,64 @@
 "title": "Marketing Data Analytics and Automation - Marketing Intern 2027",
 "uid": "dayforce:ibgllc:CANDIDATEPORTAL:3025",
 "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3025"
+},
+"dayforce:ibgllc:CANDIDATEPORTAL:3032": {
+"category": "",
+"closed_at": null,
+"company": "Interactive Brokers",
+"degrees": [],
+"experience_years": [],
+"first_seen": 1796858327,
+"locations": [
+"Mumbai, Maharashtra, India"
+],
+"posted": 1796776200,
+"source": "Dayforce",
+"title": "Retail Application Operations Associate I",
+"uid": "dayforce:ibgllc:CANDIDATEPORTAL:3032",
+"url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3032"
+},
+"dayforce:ibgllc:CANDIDATEPORTAL:3038": {
+"category": "",
+"closed_at": null,
+"company": "Interactive Brokers",
+"degrees": [],
+"experience_years": [
+4
+],
+"first_seen": 1796858327,
+"locations": [
+"Greenwich, CT, USA",
+"Chicago, IL, USA",
+"New York, NY, USA",
+"Fort Lauderdale, FL, USA"
+],
+"posted": 1796814000,
+"source": "Dayforce",
+"title": "Devex Engineer ",
+"uid": "dayforce:ibgllc:CANDIDATEPORTAL:3038",
+"url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3038"
+},
+"dayforce:ibgllc:CANDIDATEPORTAL:3042": {
+"category": "",
+"closed_at": null,
+"company": "Interactive Brokers",
+"degrees": [],
+"experience_years": [
+1,
+3,
+5
+],
+"first_seen": 1796858327,
+"locations": [
+"Greenwich, CT, USA",
+"Chicago, IL, USA"
+],
+"posted": 1796814000,
+"source": "Dayforce",
+"title": "Senior Software Developer - Python",
+"uid": "dayforce:ibgllc:CANDIDATEPORTAL:3042",
+"url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3042"
 },
 "dayforce:ibgllc:CANDIDATEPORTAL:306": {
 "category": "",
@@ -370626,7 +370684,7 @@
 },
 "dayforce:ibgllc:CANDIDATEPORTAL:956": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796858327,
 "company": "Interactive Brokers",
 "degrees": [],
 "experience_years": [
@@ -371353,7 +371411,7 @@
 },
 "eightfold:ralliant:qualitrol:1133914423031": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796858327,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1789833207,
@@ -372048,7 +372106,7 @@
 },
 "eightfold:ralliant:qualitrol:1133915300907": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796858327,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1794603216,
@@ -372573,7 +372631,7 @@
 },
 "eightfold:ralliant:qualitrol:1133915901823": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796858327,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1790173349,
@@ -373296,7 +373354,7 @@
 },
 "eightfold:ralliant:qualitrol:1133916337922": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796858327,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1792092052,
@@ -373508,7 +373566,7 @@
 },
 "eightfold:ralliant:qualitrol:1133916563761": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796858327,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1793373293,
@@ -1423760,6 +1423818,6 @@
 "url": "https://apply.workable.com/j/FD5AFF31DB"
 }
 },
-"updated": "2026-12-09T11:11:40+00:00",
+"updated": "2026-12-09T23:18:53+00:00",
 "version": 2
 }
