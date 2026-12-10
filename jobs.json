@@ -1,5 +1,5 @@
 {
-"count": 83283,
+"count": 83284,
 "jobs": {
 "ambicuity:1-click-logistics-software-engineer-i---md-hagerstown,-md,-us:b448a2fd309a057a38d7d41a0a41d603": {
 "aggregator_source": "JobSpy (Indeed)",
@@ -370567,6 +370567,24 @@
 "uid": "dayforce:ibgllc:CANDIDATEPORTAL:3042",
 "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3042"
 },
+"dayforce:ibgllc:CANDIDATEPORTAL:3049": {
+"category": "",
+"closed_at": null,
+"company": "Interactive Brokers",
+"degrees": [],
+"experience_years": [
+3
+],
+"first_seen": 1796902185,
+"locations": [
+"Kwun Tong, Kowloon, Hong Kong"
+],
+"posted": 1796862600,
+"source": "Dayforce",
+"title": "API Support Analyst",
+"uid": "dayforce:ibgllc:CANDIDATEPORTAL:3049",
+"url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3049"
+},
 "dayforce:ibgllc:CANDIDATEPORTAL:306": {
 "category": "",
 "closed_at": null,
@@ -372761,7 +372779,7 @@
 },
 "eightfold:ralliant:qualitrol:1133914935260": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796902185,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1788893219,
@@ -374175,7 +374193,7 @@
 },
 "eightfold:ralliant:qualitrol:1133916257624": {
 "category": "",
-"closed_at": null,
+"closed_at": 1796902185,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1792149434,
@@ -1430433,6 +1430451,6 @@
 "url": "https://apply.workable.com/j/FD5AFF31DB"
 }
 },
-"updated": "2026-12-10T05:01:40+00:00",
+"updated": "2026-12-10T11:29:51+00:00",
 "version": 2
 }
