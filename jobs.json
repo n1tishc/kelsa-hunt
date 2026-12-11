@@ -1,5 +1,5 @@
 {
-"count": 83762,
+"count": 83764,
 "jobs": {
 "ambicuity:1-click-logistics-software-engineer-i---md-hagerstown,-md,-us:b448a2fd309a057a38d7d41a0a41d603": {
 "aggregator_source": "JobSpy (Indeed)",
@@ -368944,7 +368944,7 @@
 },
 "dayforce:ibgllc:CANDIDATEPORTAL:1444": {
 "category": "",
-"closed_at": null,
+"closed_at": 1797025874,
 "company": "Interactive Brokers",
 "degrees": [],
 "experience_years": [],
@@ -372203,6 +372203,24 @@
 "uid": "dayforce:ibgllc:CANDIDATEPORTAL:3066",
 "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3066"
 },
+"dayforce:ibgllc:CANDIDATEPORTAL:3076": {
+"category": "",
+"closed_at": null,
+"company": "Interactive Brokers",
+"degrees": [],
+"experience_years": [
+5
+],
+"first_seen": 1797025874,
+"locations": [
+"Greenwich, CT, USA"
+],
+"posted": 1796986800,
+"source": "Dayforce",
+"title": "Software Engineer III",
+"uid": "dayforce:ibgllc:CANDIDATEPORTAL:3076",
+"url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3076"
+},
 "dayforce:ibgllc:CANDIDATEPORTAL:326": {
 "category": "",
 "closed_at": null,
@@ -375431,7 +375449,7 @@
 },
 "eightfold:ralliant:qualitrol:1133915972411": {
 "category": "",
-"closed_at": null,
+"closed_at": 1797025874,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1790173349,
@@ -376092,6 +376110,21 @@
 "title": "Production Assembly-A Shift",
 "uid": "eightfold:ralliant:qualitrol:1133916402661",
 "url": "https://ralliant.eightfold.ai/careers/job/1133916402661"
+},
+"eightfold:ralliant:qualitrol:1133916406879": {
+"category": "",
+"closed_at": null,
+"company": "Qualitrol",
+"degrees": [],
+"first_seen": 1797025874,
+"locations": [
+"Fairport, NY, United States"
+],
+"posted": 1797011633,
+"source": "Eightfold",
+"title": "Oracle EBS/ Fusion Supply Chain Architect",
+"uid": "eightfold:ralliant:qualitrol:1133916406879",
+"url": "https://ralliant.eightfold.ai/careers/job/1133916406879"
 },
 "eightfold:ralliant:qualitrol:1133916409415": {
 "category": "",
@@ -1438724,6 +1438757,6 @@
 "url": "https://apply.workable.com/j/FD5AFF31DB"
 }
 },
-"updated": "2026-12-11T14:58:29+00:00",
+"updated": "2026-12-11T21:51:20+00:00",
 "version": 2
 }
