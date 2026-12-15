@@ -1,5 +1,5 @@
 {
-"count": 84161,
+"count": 84166,
 "jobs": {
 "ambicuity:1-click-logistics-software-engineer-i---md-hagerstown,-md,-us:b448a2fd309a057a38d7d41a0a41d603": {
 "aggregator_source": "JobSpy (Indeed)",
@@ -371027,7 +371027,7 @@
 ],
 "posted": 1785924000,
 "source": "Dayforce",
-"title": "Trade Support / Professional Services Associate I (Portuguese Spanish)",
+"title": "Trade Support / Professional Services Associate I (Bilingual Portuguese)",
 "uid": "dayforce:ibgllc:CANDIDATEPORTAL:1994",
 "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/1994"
 },
@@ -374947,6 +374947,21 @@
 "uid": "eightfold:ralliant:qualitrol:1133912871992",
 "url": "https://ralliant.eightfold.ai/careers/job/1133912871992"
 },
+"eightfold:ralliant:qualitrol:1133913092503": {
+"category": "",
+"closed_at": null,
+"company": "Qualitrol",
+"degrees": [],
+"first_seen": 1797316065,
+"locations": [
+"Abu Dhabi, United Arab Emirates"
+],
+"posted": 1797275417,
+"source": "Eightfold",
+"title": "Field Service Engineer",
+"uid": "eightfold:ralliant:qualitrol:1133913092503",
+"url": "https://ralliant.eightfold.ai/careers/job/1133913092503"
+},
 "eightfold:ralliant:qualitrol:1133913205211": {
 "category": "",
 "closed_at": 1791817696,
@@ -375376,7 +375391,7 @@
 },
 "eightfold:ralliant:qualitrol:1133914349880": {
 "category": "",
-"closed_at": null,
+"closed_at": 1797316065,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1788893219,
@@ -376371,7 +376386,7 @@
 },
 "eightfold:ralliant:qualitrol:1133915559268": {
 "category": "",
-"closed_at": null,
+"closed_at": 1797316065,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1792149434,
@@ -377559,6 +377574,21 @@
 "uid": "eightfold:ralliant:qualitrol:1133916415017",
 "url": "https://ralliant.eightfold.ai/careers/job/1133916415017"
 },
+"eightfold:ralliant:qualitrol:1133916428888": {
+"category": "",
+"closed_at": null,
+"company": "Qualitrol",
+"degrees": [],
+"first_seen": 1797316065,
+"locations": [
+"Abu Dhabi, United Arab Emirates"
+],
+"posted": 1797274875,
+"source": "Eightfold",
+"title": "Senior Field Service Engineer",
+"uid": "eightfold:ralliant:qualitrol:1133916428888",
+"url": "https://ralliant.eightfold.ai/careers/job/1133916428888"
+},
 "eightfold:ralliant:qualitrol:1133916450530": {
 "category": "",
 "closed_at": null,
@@ -377891,7 +377921,7 @@
 },
 "eightfold:ralliant:qualitrol:1133916857890": {
 "category": "",
-"closed_at": 1797237763,
+"closed_at": null,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1796642605,
@@ -377899,7 +377929,7 @@
 "Ahmedabad, Gujarat, India",
 "Mumbai, Maharashtra, India"
 ],
-"posted": 1796630764,
+"posted": 1797313759,
 "source": "Eightfold",
 "title": "Sales Manager",
 "uid": "eightfold:ralliant:qualitrol:1133916857890",
@@ -378160,6 +378190,21 @@
 "uid": "eightfold:ralliant:qualitrol:1133917337517",
 "url": "https://ralliant.eightfold.ai/careers/job/1133917337517"
 },
+"eightfold:ralliant:qualitrol:1133917353432": {
+"category": "",
+"closed_at": null,
+"company": "Qualitrol",
+"degrees": [],
+"first_seen": 1797316065,
+"locations": [
+"Belfast, County Antrim, United Kingdom"
+],
+"posted": 1797276126,
+"source": "Eightfold",
+"title": "Buyer",
+"uid": "eightfold:ralliant:qualitrol:1133917353432",
+"url": "https://ralliant.eightfold.ai/careers/job/1133917353432"
+},
 "eightfold:ralliant:qualitrol:1133917383011": {
 "category": "",
 "closed_at": null,
@@ -378174,6 +378219,36 @@
 "title": "Smart Factory Data Engineer",
 "uid": "eightfold:ralliant:qualitrol:1133917383011",
 "url": "https://ralliant.eightfold.ai/careers/job/1133917383011"
+},
+"eightfold:ralliant:qualitrol:1133917387644": {
+"category": "",
+"closed_at": null,
+"company": "Qualitrol",
+"degrees": [],
+"first_seen": 1797316065,
+"locations": [
+"Belfast, County Antrim, United Kingdom"
+],
+"posted": 1797275874,
+"source": "Eightfold",
+"title": "Buyer",
+"uid": "eightfold:ralliant:qualitrol:1133917387644",
+"url": "https://ralliant.eightfold.ai/careers/job/1133917387644"
+},
+"eightfold:ralliant:qualitrol:1133917430968": {
+"category": "",
+"closed_at": null,
+"company": "Qualitrol",
+"degrees": [],
+"first_seen": 1797316065,
+"locations": [
+"Fairport, NY, United States"
+],
+"posted": 1797273644,
+"source": "Eightfold",
+"title": "Senior Customer Quality Engineer",
+"uid": "eightfold:ralliant:qualitrol:1133917430968",
+"url": "https://ralliant.eightfold.ai/careers/job/1133917430968"
 },
 "gh:adyen:5359280": {
 "category": "",
@@ -1445717,6 +1445792,6 @@
 "url": "https://apply.workable.com/j/FD5AFF31DB"
 }
 },
-"updated": "2026-12-14T13:57:28+00:00",
+"updated": "2026-12-15T06:27:50+00:00",
 "version": 2
 }
