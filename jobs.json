@@ -1,5 +1,5 @@
 {
-"count": 85080,
+"count": 85081,
 "jobs": {
 "ambicuity:1-click-logistics-software-engineer-i---md-hagerstown,-md,-us:b448a2fd309a057a38d7d41a0a41d603": {
 "aggregator_source": "JobSpy (Indeed)",
@@ -376964,6 +376964,24 @@
 "title": "Sr Software Engineer",
 "uid": "dayforce:ibgllc:CANDIDATEPORTAL:3084",
 "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3084"
+},
+"dayforce:ibgllc:CANDIDATEPORTAL:3086": {
+"category": "",
+"closed_at": null,
+"company": "Interactive Brokers",
+"degrees": [],
+"experience_years": [
+3
+],
+"first_seen": 1797430172,
+"locations": [
+"Budapest, Hungary"
+],
+"posted": 1797397200,
+"source": "Dayforce",
+"title": "Senior Privacy Analyst",
+"uid": "dayforce:ibgllc:CANDIDATEPORTAL:3086",
+"url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3086"
 },
 "dayforce:ibgllc:CANDIDATEPORTAL:326": {
 "category": "",
@@ -1461854,6 +1461872,6 @@
 "url": "https://apply.workable.com/j/FD5AFF31DB"
 }
 },
-"updated": "2026-12-16T11:43:36+00:00",
+"updated": "2026-12-16T14:09:40+00:00",
 "version": 2
 }
