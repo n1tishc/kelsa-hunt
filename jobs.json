@@ -381912,7 +381912,7 @@
 },
 "dayforce:ibgllc:CANDIDATEPORTAL:2693": {
 "category": "",
-"closed_at": null,
+"closed_at": 1798043335,
 "company": "Interactive Brokers",
 "degrees": [],
 "experience_years": [
@@ -385411,7 +385411,7 @@
 },
 "eightfold:ralliant:qualitrol:1133915106820": {
 "category": "",
-"closed_at": null,
+"closed_at": 1798043335,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1796346068,
@@ -1495134,6 +1495134,6 @@
 "url": "https://apply.workable.com/j/FD5AFF31DB"
 }
 },
-"updated": "2026-12-23T13:39:39+00:00",
+"updated": "2026-12-23T16:29:03+00:00",
 "version": 2
 }
