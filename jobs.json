@@ -1,5 +1,5 @@
 {
-"count": 87238,
+"count": 87239,
 "jobs": {
 "ambicuity:1-click-logistics-software-engineer-i---md-hagerstown,-md,-us:b448a2fd309a057a38d7d41a0a41d603": {
 "aggregator_source": "JobSpy (Indeed)",
@@ -384072,6 +384072,22 @@
 "title": "Office Coordinator",
 "uid": "dayforce:ibgllc:CANDIDATEPORTAL:3159",
 "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3159"
+},
+"dayforce:ibgllc:CANDIDATEPORTAL:3162": {
+"category": "",
+"closed_at": null,
+"company": "Interactive Brokers",
+"degrees": [],
+"experience_years": [],
+"first_seen": 1798101498,
+"locations": [
+"Mumbai, Maharashtra, India"
+],
+"posted": 1798072200,
+"source": "Dayforce",
+"title": "Campus - Client Services Associate I",
+"uid": "dayforce:ibgllc:CANDIDATEPORTAL:3162",
+"url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3162"
 },
 "dayforce:ibgllc:CANDIDATEPORTAL:326": {
 "category": "",
@@ -1499275,6 +1499291,6 @@
 "url": "https://apply.workable.com/j/FD5AFF31DB"
 }
 },
-"updated": "2026-12-24T05:57:56+00:00",
+"updated": "2026-12-24T08:38:24+00:00",
 "version": 2
 }
