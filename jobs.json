@@ -1,5 +1,5 @@
 {
-"count": 87760,
+"count": 87761,
 "jobs": {
 "ambicuity:1-click-logistics-software-engineer-i---md-hagerstown,-md,-us:b448a2fd309a057a38d7d41a0a41d603": {
 "aggregator_source": "JobSpy (Indeed)",
@@ -381195,7 +381195,7 @@
 },
 "dayforce:ibgllc:CANDIDATEPORTAL:1292": {
 "category": "",
-"closed_at": null,
+"closed_at": 1798575721,
 "company": "Interactive Brokers",
 "degrees": [],
 "experience_years": [],
@@ -384815,6 +384815,24 @@
 "title": "Client Services Associate I",
 "uid": "dayforce:ibgllc:CANDIDATEPORTAL:3167",
 "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3167"
+},
+"dayforce:ibgllc:CANDIDATEPORTAL:3176": {
+"category": "",
+"closed_at": null,
+"company": "Interactive Brokers",
+"degrees": [],
+"experience_years": [
+10
+],
+"first_seen": 1798575721,
+"locations": [
+"Greenwich, CT, USA"
+],
+"posted": 1798542000,
+"source": "Dayforce",
+"title": "Director \u2013 Custodial Operations",
+"uid": "dayforce:ibgllc:CANDIDATEPORTAL:3176",
+"url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3176"
 },
 "dayforce:ibgllc:CANDIDATEPORTAL:326": {
 "category": "",
@@ -389354,7 +389372,7 @@
 },
 "eightfold:ralliant:qualitrol:1133917103624": {
 "category": "",
-"closed_at": null,
+"closed_at": 1798575721,
 "company": "Qualitrol",
 "degrees": [],
 "first_seen": 1797454806,
@@ -1508587,6 +1508605,6 @@
 "url": "https://apply.workable.com/j/FD5AFF31DB"
 }
 },
-"updated": "2026-12-29T16:31:02+00:00",
+"updated": "2026-12-29T20:22:10+00:00",
 "version": 2
 }
